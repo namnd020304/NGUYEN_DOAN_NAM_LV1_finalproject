@@ -1,4 +1,4 @@
-INSERT INTO `dec-k20.test.dim_store` (store_key, store_id, store_name, is_active)
+{{ config(materialized='table') }}
 SELECT DISTINCT
     FARM_FINGERPRINT(store_id) AS store_key,
     store_id,

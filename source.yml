@@ -1,0 +1,8 @@
+version: 2
+sources:
+  - name: raw_data
+    database: dec-k20
+    schema: test
+    tables:
+      - name: summarysummary
+      - name: ip_locations
